@@ -1,0 +1,44 @@
+# List all models installed on your Mac
+ollama list
+
+# Download a specific model (without running it)
+ollama pull llama3.2
+
+# Delete a model to free up disk space
+ollama rm llama3.2
+
+# Show information/metadata about a specific model
+ollama show llama3.2
+
+------------
+
+# Start a chat session with a model (will download if not found)
+ollama run llama3.2
+
+# Run a quick command and exit immediately
+ollama run llama3.2 "Summarize the history of Python in two sentences"
+
+# Pipe a local file into a model for analysis
+cat my_script.py | ollama run llama3.2 "Find the bugs in this code"
+
+---------------
+
+# Check which models are currently loaded into your RAM
+ollama ps
+
+# Stop a running model to free up memory (RAM)
+ollama stop llama3.2
+
+# Manually start the Ollama server (if the menu bar app isn't open)
+ollama serve
+
+----------
+
+# Install the official Ollama Python library
+pip install ollama
+
+# Create your virtual environment (as discussed earlier)
+python3 -m venv ollama-env
+
+# Activate your environment
+source ollama-env/bin/activate
